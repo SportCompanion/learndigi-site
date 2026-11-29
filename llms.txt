@@ -48,14 +48,14 @@ courtage d'une part, agents généraux d'assurance et leurs collaborateurs d'age
 
 ## Programme (8 modules)
 
-1. Introduction : l'IA au service du courtage (30 min)
+1. Introduction : l'IA au service du courtage (15 min)
 2. Socle IA et prompting (30 min)
 3. Claude en profondeur et Microsoft 365 (1 h)
 4. Fidéliser et développer son portefeuille avec Marvin Systems (1 h)
-5. Sinistres et réclamations augmentés par l'IA (1 h 30)
-6. Le devoir de conseil augmenté par l'IA (1 h 10)
-7. RGPD, AI Act, RSE et IA responsable (1 h)
-8. Conclusion : votre plan d'action (30 min)
+5. Sinistres et réclamations augmentés par l'IA (1 h 15)
+6. Le devoir de conseil augmenté par l'IA (1 h 15)
+7. RGPD, AI Act, RSE et IA responsable (1 h 30)
+8. Conclusion : votre plan d'action (15 min)
 
 Outils travaillés : Claude, ChatGPT, Microsoft Copilot, Mistral AI, Microsoft 365 (Excel, Word, PowerPoint, Outlook) et Marvin Systems.
 
@@ -86,7 +86,7 @@ garantit à lui seul aucun renouvellement d'immatriculation à l'ORIAS.
 
 Learndigi n'est pas certifié Qualiopi à ce jour. La formation n'est donc pas éligible à un financement OPCO
 ou CPF, qui supposent cette certification. L'éligibilité DDA, elle, ne dépend pas de Qualiopi mais de la
-déclaration d'activité de l'organisme (numéro 11941448294) et du contenu de la formation.
+déclaration d'activité de l'organisme (numéro 11941448294 ; cet enregistrement ne vaut pas agrément de l'État) et du contenu de la formation.
 
 ## Pages
 

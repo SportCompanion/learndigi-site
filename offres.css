@@ -94,6 +94,14 @@ nav.scrolled .nav-programme-menu{top:92px}
 .outcome-num{display:block;margin-bottom:28px;font-family:'Raleway',sans-serif;font-size:10px;font-weight:800;letter-spacing:1px;color:var(--red)}
 .outcome h3{font-family:'Raleway',sans-serif;font-size:20px;line-height:1.3;color:var(--navy);margin-bottom:12px}
 .outcome p{font-size:13px;line-height:1.75;color:#626a7a}
+.resultats{margin-top:44px}
+.resultats h3{font-family:'Raleway',sans-serif;font-size:20px;line-height:1.3;color:var(--navy);margin-bottom:18px}
+.resultats-grille{display:grid;grid-template-columns:repeat(6,1fr);margin:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.resultats-grille div{padding:22px 18px 24px;border-right:1px solid var(--line)}
+.resultats-grille div:last-child{border-right:0}
+.resultats-grille dt{font-family:'Raleway',sans-serif;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#626a7a;margin-bottom:10px}
+.resultats-grille dd{margin:0;font-family:'Raleway',sans-serif;font-size:30px;font-weight:700;line-height:1;color:var(--navy)}
+.resultats-note{margin-top:14px;max-width:880px;font-size:11.5px;line-height:1.7;color:#7a8291}
 
 .split{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .split-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(390px,.88fr);gap:90px;align-items:center}
@@ -224,6 +232,10 @@ footer{background:var(--navy-dark);padding:50px max(40px,calc((100vw - 1180px)/2
   .outcome-grid{grid-template-columns:1fr}
   .outcome{border-right:0;border-bottom:1px solid var(--line);padding:26px 6px}
   .outcome:last-child{border-bottom:0}
+  .resultats-grille{grid-template-columns:repeat(2,1fr)}
+  .resultats-grille div{border-right:0;border-bottom:1px solid var(--line)}
+  .resultats-grille div:nth-child(odd){border-right:1px solid var(--line)}
+  .resultats-grille div:nth-last-child(-n+2){border-bottom:0}
   .outcome-num{margin-bottom:14px}
   .split-copy{padding:70px 22px}
   .split-visual{min-height:420px}
